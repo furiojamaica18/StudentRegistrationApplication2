@@ -18,15 +18,21 @@ namespace StudentRegistrationApplication2
             InitializeComponent();
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void DialogBoxx(string fName, string lName) 
         {
-
+            MessageBox.Show("Student name: " + fName + " " + lName);
+        }
+        private void DialogBoxx(string fName, string lName, string program)
+        {
+            MessageBox.Show("Student name: " + fName + " " + lName + "\nProgram: " + program);
+        }
+        private void DialogBoxx(string fName, string lName, string program, string mName, string gender, string days, string months, string years)
+        {
+            MessageBox.Show(
+               "Student name: " + fName + " " + mName + " " + lName + "\nGender: " + gender + "\nDate of Birth: "
+               + days + "/" + months + "/" + years + "\nProgram: " + program);
         }
 
-        private void label5_Click(object sender, EventArgs e)
-        {
-
-        }
 
         private void Form1_Load(object sender, EventArgs e)
         {
@@ -52,6 +58,7 @@ namespace StudentRegistrationApplication2
             foreach (string program in Programs) { 
             programComboBox.Items.Add(program);
             }
+
         }
 
         private void register_Click(object sender, EventArgs e)
@@ -71,9 +78,19 @@ namespace StudentRegistrationApplication2
             string program = programComboBox.SelectedItem.ToString();
            
 
-            MessageBox.Show(
-                "Student name: " + fName + " " + mName + " " + lName + "\nGender: " + gender + "\nDate of Birth: "
-                + days + "/" + months + "/" + years + "\nProgram: " + program);
+            DialogBoxx(fName, lName);
+            DialogBoxx(fName, lName, program);
+            DialogBoxx(fName, lName, program, mName, gender, days, months, years);
+        }
+        private void button1_Click(object sender, EventArgs e)
+        {
+             OpenFileDialog OFD= new OpenFileDialog();
+             OFD.Filter = "Image Files|*.jpg;*.jpeg;*.png;";
+
+            if (OFD.ShowDialog() == DialogResult.OK)
+            {
+                studentImage.ImageLocation = OFD.FileName;
+            }
         }
     }
 }
