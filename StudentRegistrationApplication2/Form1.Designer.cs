@@ -45,6 +45,10 @@
             this.year = new System.Windows.Forms.ComboBox();
             this.programComboBox = new System.Windows.Forms.ComboBox();
             this.register = new System.Windows.Forms.Button();
+            this.studentImage = new System.Windows.Forms.PictureBox();
+            this.openFileDialog1 = new System.Windows.Forms.OpenFileDialog();
+            this.button1 = new System.Windows.Forms.Button();
+            ((System.ComponentModel.ISupportInitialize)(this.studentImage)).BeginInit();
             this.SuspendLayout();
             // 
             // label1
@@ -56,7 +60,6 @@
             this.label1.Size = new System.Drawing.Size(100, 20);
             this.label1.TabIndex = 0;
             this.label1.Text = "Last name*";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // label2
             // 
@@ -97,7 +100,6 @@
             this.label5.Size = new System.Drawing.Size(76, 20);
             this.label5.TabIndex = 4;
             this.label5.Text = "Gender*";
-            this.label5.Click += new System.EventHandler(this.label5_Click);
             // 
             // label6
             // 
@@ -221,12 +223,38 @@
             this.register.UseVisualStyleBackColor = false;
             this.register.Click += new System.EventHandler(this.register_Click);
             // 
+            // studentImage
+            // 
+            this.studentImage.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
+            this.studentImage.Location = new System.Drawing.Point(516, 61);
+            this.studentImage.Name = "studentImage";
+            this.studentImage.Size = new System.Drawing.Size(213, 221);
+            this.studentImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.studentImage.TabIndex = 17;
+            this.studentImage.TabStop = false;
+            // 
+            // openFileDialog1
+            // 
+            this.openFileDialog1.FileName = "openFileDialog1";
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(584, 288);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(86, 26);
+            this.button1.TabIndex = 18;
+            this.button1.Text = "Browse";
+            this.button1.UseVisualStyleBackColor = true;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.Moccasin;
-            this.ClientSize = new System.Drawing.Size(561, 498);
+            this.ClientSize = new System.Drawing.Size(765, 498);
+            this.Controls.Add(this.button1);
+            this.Controls.Add(this.studentImage);
             this.Controls.Add(this.register);
             this.Controls.Add(this.programComboBox);
             this.Controls.Add(this.year);
@@ -247,6 +275,7 @@
             this.Name = "Form1";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
+            ((System.ComponentModel.ISupportInitialize)(this.studentImage)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -271,6 +300,9 @@
         private System.Windows.Forms.ComboBox year;
         private System.Windows.Forms.ComboBox programComboBox;
         private System.Windows.Forms.Button register;
+        private System.Windows.Forms.PictureBox studentImage;
+        private System.Windows.Forms.OpenFileDialog openFileDialog1;
+        private System.Windows.Forms.Button button1;
     }
 }
 
